@@ -84,7 +84,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@lezer/python": "1.1.19",
+    "@lezer/python": "1.1.20",
     "acorn": "8.19.0",
     "css-tree": "3.2.1",
     "google-libphonenumber": "3.2.48",
